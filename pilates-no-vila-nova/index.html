@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Pilates no Vila Nova em Joinville | Lótus FisioPilates</title>
-  <meta name="description" content="Unidade do Vila Nova da Lótus FisioPilates: pilates e reabilitação pelo método pilates na Rua São Firmino, 88, em Joinville. Segunda a sexta, das 6h às 21h." />
+  <title>Pilates no Vila Nova, Joinville | Lótus FisioPilates</title>
+  <meta name="description" content="Lótus FisioPilates no Vila Nova, Joinville: Pilates conduzido por fisioterapeutas, na Rua São Firmino, 88. Aula avaliativa, estacionamento e horário das 6h às 21h." />
   <meta name="theme-color" content="#063f3e" />
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y1P8HC9DK9"></script>
   <script>
@@ -17,13 +17,13 @@
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="pt_BR" />
   <meta property="og:url" content="https://lotuspilatesjlle.com.br/pilates-no-vila-nova/" />
-  <meta property="og:title" content="Pilates no Vila Nova em Joinville | Lótus FisioPilates" />
-  <meta property="og:description" content="Estúdio do Vila Nova na Rua São Firmino, 88. Pilates e reabilitação pelo método pilates, de segunda a sexta, das 6h às 21h." />
+  <meta property="og:title" content="Pilates no Vila Nova, Joinville | Lótus FisioPilates" />
+  <meta property="og:description" content="Estúdio de Pilates no Vila Nova, com aula conduzida por fisioterapeutas. Rua São Firmino, 88. Estacionamento. Segunda a sexta, das 6h às 21h." />
   <meta property="og:image" content="https://lotuspilatesjlle.com.br/assets/img/home-suspenso.jpg" />
-  <meta property="og:image:alt" content="Profissional acompanhando um exercício suspenso no Cadillac, no estúdio do Vila Nova" />
+  <meta property="og:image:alt" content="Fisioterapeuta acompanhando um exercício no Cadillac, no estúdio do Vila Nova da Lótus FisioPilates" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Pilates no Vila Nova em Joinville | Lótus FisioPilates" />
-  <meta name="twitter:description" content="Unidade do Vila Nova da Lótus FisioPilates, na Rua São Firmino, 88. Pilates e reabilitação pelo método pilates." />
+  <meta name="twitter:title" content="Pilates no Vila Nova, Joinville | Lótus FisioPilates" />
+  <meta name="twitter:description" content="Pilates no Vila Nova com fisioterapeutas, na Rua São Firmino, 88, em Joinville. Aula avaliativa pelo WhatsApp." />
   <meta name="twitter:image" content="https://lotuspilatesjlle.com.br/assets/img/home-suspenso.jpg" />
   <link rel="icon" href="../assets/img/favicon_lotus-fisioterapia.png" />
   <link rel="stylesheet" href="../assets/css/style.css" />
@@ -38,19 +38,36 @@
       object-fit: cover;
       object-position: center 20%;
     }
+    .audience-grid {
+      display: grid;
+      gap: 1.25rem;
+    }
+    @media (min-width: 800px) {
+      .audience-grid { grid-template-columns: 1fr 1fr; }
+    }
+    .audience-card {
+      background: #fff;
+      border-radius: var(--radius);
+      padding: 1.25rem 1.35rem 1.35rem;
+      box-shadow: var(--shadow);
+    }
+    .audience-card h3 { margin: 0 0 0.45rem; }
+    .audience-card p { margin: 0; }
   </style>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "ExerciseGym",
-        "@id": "https://lotuspilatesjlle.com.br/pilates-no-vila-nova/#unidade",
+        "@type": "SportsActivityLocation",
+        "@id": "https://lotuspilatesjlle.com.br/#sede-vila-nova",
         "name": "Lótus FisioPilates — Vila Nova",
+        "description": "Unidade do Vila Nova da Lótus FisioPilates, em Joinville. Pilates e reabilitação pelo método Pilates, com aula conduzida por fisioterapeutas. A unidade tem estacionamento.",
+        "parentOrganization": { "@id": "https://lotuspilatesjlle.com.br/#negocio" },
         "url": "https://lotuspilatesjlle.com.br/pilates-no-vila-nova/",
         "image": "https://lotuspilatesjlle.com.br/assets/img/home-suspenso.jpg",
-        "description": "Unidade do Vila Nova da Lótus FisioPilates, com pilates e reabilitação pelo método pilates.",
         "telephone": "+55-47-99289-7343",
+        "hasMap": "https://www.google.com/maps/search/?api=1&query=Rua%20S%C3%A3o%20Firmino%2088%20Joinville",
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "Rua São Firmino, 88",
@@ -58,40 +75,104 @@
           "addressRegion": "SC",
           "addressCountry": "BR"
         },
+        "areaServed": [
+          { "@type": "City", "name": "Joinville" },
+          { "@type": "AdministrativeArea", "name": "Vila Nova" }
+        ],
         "openingHoursSpecification": {
           "@type": "OpeningHoursSpecification",
           "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
           "opens": "06:00",
           "closes": "21:00"
+        },
+        "amenityFeature": {
+          "@type": "LocationFeatureSpecification",
+          "name": "Estacionamento",
+          "value": true
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Atendimentos no Vila Nova",
+          "itemListElement": [
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Pilates", "description": "Aula de Pilates conduzida por fisioterapeutas, planejada para o objetivo de cada pessoa, no Vila Nova." } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Reabilitação pelo método Pilates", "description": "Retorno ao movimento pelo método Pilates, depois da avaliação, na unidade do Vila Nova." } }
+          ]
         }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://lotuspilatesjlle.com.br/" },
+          { "@type": "ListItem", "position": 2, "name": "Vila Nova", "item": "https://lotuspilatesjlle.com.br/pilates-no-vila-nova/" }
+        ]
       },
       {
         "@type": "FAQPage",
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Onde fica o pilates no Vila Nova em Joinville?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Na Lótus FisioPilates, Rua São Firmino, 88, no Vila Nova, em Joinville. O atendimento é de segunda a sexta, das 6h às 21h. A página é https://lotuspilatesjlle.com.br/pilates-no-vila-nova/." }
+            "name": "Onde fazer Pilates no Vila Nova, em Joinville?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Na Lótus FisioPilates, Rua São Firmino, 88, no bairro Vila Nova, em Joinville, Santa Catarina. A unidade tem estacionamento. O horário é de segunda a sexta, das 6h às 21h. A página é https://lotuspilatesjlle.com.br/pilates-no-vila-nova/." }
           },
           {
             "@type": "Question",
-            "name": "O que a unidade do Vila Nova atende?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Pilates e reabilitação pelo método pilates. A aula segue a avaliação: condicionamento, postura, força, dor e retorno ao movimento. Fisioterapia e terapias manuais ficam na sede do Anita Garibaldi, Rua Anita Garibaldi, 293." }
+            "name": "Como escolher um bom estúdio de Pilates?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Vale procurar aula avaliativa, plano feito para a pessoa, acompanhamento de quem entende do corpo e progressão ao longo do tempo. No Vila Nova, a Lótus FisioPilates conduz o Pilates com fisioterapeutas, na Rua São Firmino, 88." }
           },
           {
             "@type": "Question",
-            "name": "Tem fisioterapia no Vila Nova?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Não. No Vila Nova o atendimento é pilates e reabilitação pelo método pilates. Fisioterapia e terapias manuais são no estúdio do Anita Garibaldi, Rua Anita Garibaldi, 293." }
+            "name": "O Pilates é indicado para quem sente dor nas costas?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Pode auxiliar, depois da avaliação. O trabalho de força, mobilidade e controle postural pode deixar a lombar e a cervical mais estáveis. Não substitui avaliação médica e não promete o fim da dor. Na Lótus, a reabilitação pelo método Pilates acontece no Vila Nova." }
           },
           {
             "@type": "Question",
-            "name": "Qual o horário do estúdio do Vila Nova?",
-            "acceptedAnswer": { "@type": "Answer", "text": "De segunda a sexta, das 6h às 21h, na Rua São Firmino, 88." }
+            "name": "Gestantes podem praticar Pilates?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Podem, com liberação do pré-natal. No Vila Nova a aula é conduzida por fisioterapeutas e ajustada à barriga e ao trimestre. O detalhe está em https://lotuspilatesjlle.com.br/pilates-para-gestantes/." }
           },
           {
             "@type": "Question",
-            "name": "Como agendar pilates no Vila Nova?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Pelo WhatsApp (47) 99289-7343. Diga que prefere a unidade do Vila Nova, Rua São Firmino, 88." }
+            "name": "Idosos podem fazer Pilates?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Podem. O Pilates para a terceira idade, no Vila Nova, trabalha equilíbrio, força e mobilidade no ritmo da pessoa, com fisioterapeuta por perto. O horário da Lótus FisioPilates é de segunda a sexta, das 6h às 21h." }
+          },
+          {
+            "@type": "Question",
+            "name": "Nunca pratiquei Pilates. Posso começar?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Pode. A aula avaliativa no Vila Nova parte do que a pessoa consegue fazer no dia, inclusive quem é sedentário ou nunca treinou. Não é preciso experiência anterior." }
+          },
+          {
+            "@type": "Question",
+            "name": "O Pilates ajuda a melhorar a postura?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Pode contribuir. A aula organiza coluna, peito e quadril e treina o controle do centro do corpo. Na Lótus FisioPilates do Vila Nova o plano segue a avaliação, não uma sequência igual para todo mundo." }
+          },
+          {
+            "@type": "Question",
+            "name": "O Pilates ajuda no fortalecimento muscular?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Ajuda a ganhar força com controle, no Cadillac, na chair e nos outros aparelhos do estúdio do Vila Nova. A carga sobe conforme a pessoa evolui." }
+          },
+          {
+            "@type": "Question",
+            "name": "O Pilates pode auxiliar na recuperação de lesões?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Pode auxiliar na recuperação funcional, quando houver indicação e depois da avaliação. No Vila Nova isso é reabilitação pelo método Pilates. Não é atendimento de fisioterapia. Fisioterapia e terapias manuais são no Anita Garibaldi, Rua Anita Garibaldi, 293." }
+          },
+          {
+            "@type": "Question",
+            "name": "Qual a diferença entre Pilates e fisioterapia?",
+            "acceptedAnswer": { "@type": "Answer", "text": "O Pilates é o método de movimento. Na unidade do Vila Nova ele é conduzido por fisioterapeutas. A fisioterapia, como tratamento, e as terapias manuais são atendidas na sede do Anita Garibaldi, Rua Anita Garibaldi, 293." }
+          },
+          {
+            "@type": "Question",
+            "name": "Como são planejadas as aulas na Lótus FisioPilates?",
+            "acceptedAnswer": { "@type": "Answer", "text": "A aula avaliativa escuta objetivo, limite e condição do dia. A fisioterapeuta planeja o exercício e acompanha a evolução. O ritmo é da pessoa, e a progressão continua." }
+          },
+          {
+            "@type": "Question",
+            "name": "As aulas respeitam as limitações de cada aluno?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Sim. No Vila Nova a aula muda se a dor, a barriga ou o cansaço pedem outro caminho. Respeitar o limite não significa repetir sempre o mesmo exercício: a evolução entra no plano." }
+          },
+          {
+            "@type": "Question",
+            "name": "Como agendar uma aula avaliativa na unidade Vila Nova?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Pelo WhatsApp (47) 99289-7343. Diga que quer a aula avaliativa na unidade do Vila Nova, Rua São Firmino, 88. O horário de atendimento é de segunda a sexta, das 6h às 21h." }
           }
         ]
       }
@@ -123,7 +204,7 @@
           </div>
         </div>
         <a href="#contato">Contato</a>
-        <a class="btn btn--sm" href="https://wa.me/5547992897343?text=Ol%C3%A1%2C%20quero%20agendar%20pilates%20no%20Vila%20Nova%20na%20L%C3%B3tus." target="_blank" rel="noopener">Agendar</a>
+        <a class="btn btn--sm" href="https://wa.me/5547992897343?text=Ol%C3%A1%2C%20quero%20agendar%20uma%20aula%20avaliativa%20no%20Vila%20Nova%20na%20L%C3%B3tus." target="_blank" rel="noopener">Agendar</a>
       </nav>
     </div>
   </header>
@@ -137,95 +218,142 @@
               <li aria-current="page">Vila Nova</li>
             </ol>
           </nav>
-          <p class="eyebrow">Unidade do Vila Nova · Joinville</p>
-          <h1 id="hero-title">Pilates no Vila Nova, na Rua São Firmino.</h1>
-          <p class="lead">Esta é a unidade do bairro. O atendimento aqui é pilates e reabilitação pelo método pilates, com aula acompanhada. Fisioterapia e terapias manuais ficam na outra sede, no Anita Garibaldi.</p>
+          <p class="eyebrow">Lótus FisioPilates · Vila Nova, Joinville</p>
+          <h1 id="hero-title">Pilates no Vila Nova, Joinville: movimento, saúde e evolução em cada fase da vida.</h1>
+          <p class="lead">Na Lótus FisioPilates, cada aula é planejada com atenção às suas necessidades, respeitando seu ritmo e estimulando sua evolução. No Vila Nova, fisioterapeutas conduzem o Pilates. Unimos a tradição do método à leitura do corpo de quem chega.</p>
           <div class="hero__cta">
-            <a class="btn" href="https://wa.me/5547992897343?text=Ol%C3%A1%2C%20quero%20agendar%20pilates%20no%20Vila%20Nova%20na%20L%C3%B3tus." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+            <a class="btn" href="https://wa.me/5547992897343?text=Ol%C3%A1%2C%20quero%20agendar%20uma%20aula%20avaliativa%20no%20Vila%20Nova%20na%20L%C3%B3tus." target="_blank" rel="noopener">Agende sua aula avaliativa</a>
+            <a class="btn btn--ghost" href="#unidade">Conheça nossa unidade</a>
           </div>
           <div class="hero-metrics" aria-label="Endereço e horário">
             <span><strong>Vila Nova</strong> Rua São Firmino, 88</span>
+            <span><strong>Estacionamento</strong> Na unidade</span>
             <span><strong>06:00–21:00</strong> Segunda a sexta</span>
           </div>
         </div>
         <div class="hero__visual reveal">
-          <img class="hero__image" src="../assets/img/home-suspenso-720.jpg" srcset="../assets/img/home-suspenso-720.jpg 720w, ../assets/img/home-suspenso.jpg 1100w" sizes="(max-width: 919px) 92vw, 42vw" width="1100" height="955" alt="Profissional acompanhando um exercício suspenso no Cadillac, no estúdio do Vila Nova" fetchpriority="high" />
+          <img class="hero__image" src="../assets/img/home-suspenso-720.jpg" srcset="../assets/img/home-suspenso-720.jpg 720w, ../assets/img/home-suspenso.jpg 1100w" sizes="(max-width: 919px) 92vw, 42vw" width="1100" height="955" alt="Fisioterapeuta acompanhando um exercício no Cadillac, no estúdio do Vila Nova da Lótus FisioPilates" fetchpriority="high" />
         </div>
       </div>
     </section>
 
-    <section class="section section--intro" id="conteudo">
+    <section class="section section--intro" id="unidade">
       <div class="wrap about-flow">
         <div class="about-title reveal">
           <p class="eyebrow">A unidade</p>
-          <h2>Um estúdio de pilates no Vila Nova, com horário longo.</h2>
+          <h2>Conheça a Lótus FisioPilates no Vila Nova.</h2>
+        </div>
+        <div class="intro-copy reveal" id="conteudo">
+          <p>O estúdio de Pilates do Vila Nova fica na Rua São Firmino, 88, em Joinville, Santa Catarina. É uma das duas sedes da Lótus FisioPilates. Aqui o atendimento é aula de Pilates e reabilitação pelo método, com estacionamento na unidade e expediente de segunda a sexta, das 6h às 21h.</p>
+          <p>O ambiente foi pensado para a pessoa se concentrar no próprio movimento: sala organizada, aparelho por perto e uma fisioterapeuta acompanhando o exercício. Não é uma sequência igual para a turma inteira. A aula escuta o que dói, o que já melhorou e o que a pessoa quer conseguir fazer.</p>
+          <p>Quem procura Pilates em Joinville e mora ou trabalha no Vila Nova encontra nesta página o endereço, o horário e o caminho da aula avaliativa. As duas sedes e os bairros de acesso estão na página de <a href="../pilates-em-joinville/">Pilates em Joinville</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="diferencial">
+      <div class="wrap section-head reveal">
+        <p class="eyebrow">Como a aula acontece</p>
+        <h2>Mais do que uma aula de Pilates, um acompanhamento pensado para você.</h2>
+        <p class="lead">Respeitamos o ritmo de cada pessoa, mas não deixamos de estimular a evolução. A aula não é uma lista fixa de exercícios.</p>
+      </div>
+      <div class="wrap care-row reveal">
+        <article class="care-card care-card--accent"><span>01</span><strong>Avaliação</strong><p>A fisioterapeuta escuta objetivo, dor, limite e o que a pessoa já faz no dia a dia.</p></article>
+        <article class="care-card"><span>02</span><strong>Planejamento</strong><p>O exercício sai dessa conversa. Gestante, idoso, iniciante e quem já treina não fazem a mesma aula.</p></article>
+        <article class="care-card"><span>03</span><strong>Acompanhamento</strong><p>Quem conduz vê a postura no aparelho e troca o movimento se o dia pede outro caminho.</p></article>
+        <article class="care-card"><span>04</span><strong>Progressão</strong><p>A carga e o desafio sobem quando o corpo aguenta. O limite é respeitado, a evolução continua.</p></article>
+      </div>
+    </section>
+
+    <section class="section section--soft" id="fases">
+      <div class="wrap section-head reveal">
+        <p class="eyebrow">Para quem</p>
+        <h2>Existe um Pilates adequado para diferentes momentos e objetivos da vida.</h2>
+      </div>
+      <div class="wrap audience-grid reveal">
+        <article class="audience-card">
+          <h3>Pilates para gestantes</h3>
+          <p>Pode acompanhar a gravidez quando o pré-natal libera. A aula muda com a barriga e o trimestre: postura, respiração e um esforço que não comprime o abdômen. O caminho completo está na página de <a href="../pilates-para-gestantes/">Pilates para gestantes</a>.</p>
+        </article>
+        <article class="audience-card">
+          <h3>Pilates para idosos</h3>
+          <p>Na terceira idade, o método pode auxiliar equilíbrio, força de pernas e segurança para levantar, caminhar e carregar o dia. A aula no Vila Nova segue o ritmo da pessoa, com fisioterapeuta por perto.</p>
+        </article>
+        <article class="audience-card">
+          <h3>Pilates para iniciantes</h3>
+          <p>Quem nunca praticou, quem é sedentário e quem tem receio de academia começa pela aula avaliativa. Não há sequência avançada no primeiro dia. O movimento é o que o corpo consegue fazer agora.</p>
+        </article>
+        <article class="audience-card">
+          <h3>Pilates para dor nas costas</h3>
+          <p>Dor lombar, dor cervical e desconforto de quem passa o dia sentado entram na avaliação. O Pilates pode auxiliar o controle da coluna. Não substitui o médico e não promete que a dor desapareça. Mais detalhes em <a href="../pilates-para-dor-nas-costas/">Pilates para dor nas costas</a>.</p>
+        </article>
+        <article class="audience-card">
+          <h3>Pilates para postura</h3>
+          <p>Pode favorecer o alinhamento de lombar, peito e quadril. A pessoa aprende a sustentar a própria postura no aparelho e, com o tempo, no trabalho e em casa.</p>
+        </article>
+        <article class="audience-card">
+          <h3>Pilates para fortalecimento</h3>
+          <p>A força vem com controle, não com impacto. Serve para quem quer ganhar músculo com consciência, inclusive homens e mulheres que já treinam fora. Homens encontram um recorte na página de <a href="../pilates-para-homens/">Pilates para homens</a>.</p>
+        </article>
+        <article class="audience-card">
+          <h3>Pilates para mobilidade e flexibilidade</h3>
+          <p>Quadril, coluna e ombros ganham amplitude com apoio do aparelho. Pode auxiliar quem sente o corpo travado, sem forçar uma posição que a articulação não alcança.</p>
+        </article>
+        <article class="audience-card">
+          <h3>Pilates para condicionamento físico</h3>
+          <p>Pode ser o treino principal ou o complemento da academia, da corrida e de outros esportes. Entra força, fôlego de controle e qualidade de movimento. O recorte está em <a href="../pilates-para-condicionamento-fisico/">Pilates para condicionamento físico</a>.</p>
+        </article>
+        <article class="audience-card">
+          <h3>Pilates para reabilitação</h3>
+          <p>Depois de lesão, cirurgia ou um período parado, o método pode auxiliar a recuperação funcional, se houver indicação e avaliação. No Vila Nova isso é reabilitação pelo Pilates. O tratamento de fisioterapia fica no Anita Garibaldi.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="coluna">
+      <div class="wrap about-flow">
+        <div class="about-title reveal">
+          <p class="eyebrow">Coluna</p>
+          <h2>Pilates pode ajudar quem sente dores nas costas?</h2>
         </div>
         <div class="intro-copy reveal">
-          <p>A sede fica na Rua São Firmino, 88. O expediente vai de segunda a sexta, das 6h às 21h, então cabe antes do trabalho, no meio do dia ou no fim da tarde.</p>
-          <p>A aula começa pela avaliação. A partir dela, o pilates entra como treino de postura, força e condicionamento, ou como reabilitação pelo método quando a pessoa volta de uma dor ou de uma lesão. O profissional conduz o exercício no aparelho e ajusta a carga ao dia.</p>
-          <p>Quem precisa de fisioterapia ou de terapia manual marca na sede do Anita Garibaldi, Rua Anita Garibaldi, 293. As duas unidades e os bairros de acesso estão na página de <a href="../pilates-em-joinville/">pilates em Joinville</a>.</p>
+          <p>Pode auxiliar, e a resposta honesta começa pela avaliação. Dor lombar, dor cervical, hérnia de disco, escoliose e dor muscular não recebem o mesmo exercício. A fisioterapeuta escuta o caso antes de escolher a posição e a carga.</p>
+          <p>O que o método treina, quando indicado, é o que segura a coluna no dia: força do centro do corpo, mobilidade sem tranco e consciência de como a pessoa senta, levanta e carrega peso. Isso pode favorecer a postura e reduzir a sobrecarga. Não é promessa de cura e não substitui o acompanhamento médico.</p>
+          <p>Na unidade do Vila Nova, esse caminho é a reabilitação pelo método Pilates. Quem precisa de fisioterapia ou terapia manual marca na sede do Anita Garibaldi, Rua Anita Garibaldi, 293.</p>
         </div>
       </div>
     </section>
 
-    <section class="section" id="estudio">
+    <section class="section section--soft" id="metodo">
+      <div class="wrap about-flow">
+        <div class="about-title reveal">
+          <p class="eyebrow">O método</p>
+          <h2>A essência do Pilates, acompanhando a evolução do movimento.</h2>
+        </div>
+        <div class="intro-copy reveal">
+          <p>Joseph Pilates organizou o método em torno de controle, concentração, precisão, fluidez, respiração e centro. A Lótus FisioPilates mantém essa essência na aula do Vila Nova.</p>
+          <p>O que mudou é a leitura do corpo. As fisioterapeutas usam o que a prática contemporânea sabe de biomecânica e controle motor para escolher o exercício, sem transformar a aula numa moda passageira e sem abandonar o aparelho e os princípios do método.</p>
+          <p>Tradição com evolução: o Pilates continua reconhecível, e o plano continua sendo o da pessoa que está na sala.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="ambiente">
       <div class="wrap editorial">
         <figure class="vilanova-photo reveal">
-          <img src="../assets/img/forma-vila-720.jpg" srcset="../assets/img/forma-vila-720.jpg 540w, ../assets/img/forma-vila.jpg 900w" sizes="(max-width: 919px) 92vw, 34vw" width="900" height="1200" alt="Exercício na chair no estúdio do Vila Nova da Lótus FisioPilates" loading="lazy" decoding="async" />
+          <img src="../assets/img/forma-vila-720.jpg" srcset="../assets/img/forma-vila-720.jpg 540w, ../assets/img/forma-vila.jpg 900w" sizes="(max-width: 919px) 92vw, 34vw" width="900" height="1200" alt="Exercício na chair no estúdio do Vila Nova da Lótus FisioPilates, em Joinville" loading="lazy" decoding="async" />
         </figure>
         <div class="editorial__copy reveal">
-          <p class="eyebrow">No estúdio</p>
-          <h2>Cadillac, chair e aula acompanhada.</h2>
-          <p>No Cadillac, molas e alças sustentam o corpo no exercício suspenso. Na chair, a força sobe em um apoio menor, com o tronco organizado. Os dois aparelhos estão nesta unidade.</p>
-          <p>O mesmo estúdio recebe quem treina para condicionamento, quem cuida da postura, quem está grávida e quem usa o pilates na reabilitação. O caminho muda depois da avaliação. O método é o mesmo.</p>
+          <p class="eyebrow">A sala</p>
+          <h2>Um ambiente acolhedor para cuidar de você.</h2>
+          <p>No Cadillac, alças e molas sustentam o corpo no exercício suspenso. Na chair, a força sobe num apoio menor, com o tronco organizado. São aparelhos desta unidade, usados com a fisioterapeuta ao lado.</p>
+          <p>A sala é silenciosa o bastante para a pessoa prestar atenção no próprio movimento. O profissionalismo está no ajuste do exercício, não num discurso de pressa. Quem chega de carro conta com estacionamento na unidade.</p>
           <ul class="ticks">
-            <li>Pilates para força, postura e condicionamento</li>
-            <li>Reabilitação pelo método pilates</li>
-            <li>Aula acompanhada, de segunda a sexta</li>
+            <li>Aula conduzida por fisioterapeutas</li>
+            <li>Cadillac e chair nesta sede</li>
+            <li>Estacionamento na unidade</li>
           </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--soft" id="atendimentos">
-      <div class="wrap section-head reveal">
-        <p class="eyebrow">Atendimentos</p>
-        <h2>O que se faz nesta unidade.</h2>
-      </div>
-      <div class="wrap care-row reveal" aria-label="Atendimentos no Vila Nova">
-        <article class="care-card care-card--accent"><span>01</span><strong>Pilates</strong><p>Condicionamento, postura e força, como treino principal ou junto da academia.</p></article>
-        <article class="care-card"><span>02</span><strong>Reabilitação</strong><p>Retorno ao movimento pelo método pilates, depois da avaliação.</p></article>
-        <article class="care-card"><span>03</span><strong>Outra sede</strong><p>Fisioterapia e terapias manuais são no Anita Garibaldi.</p></article>
-      </div>
-    </section>
-
-    <section class="section" id="faq">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <p class="eyebrow">Dúvidas frequentes</p>
-          <h2>A unidade do Vila Nova.</h2>
-        </div>
-        <div class="faq-list reveal">
-          <details class="faq-item is-open" open>
-            <summary>Onde fica o pilates no Vila Nova em Joinville?</summary>
-            <div class="faq-answer"><div><p>Na Lótus FisioPilates, Rua São Firmino, 88. O atendimento é de segunda a sexta, das 6h às 21h.</p></div></div>
-          </details>
-          <details class="faq-item">
-            <summary>O que a unidade do Vila Nova atende?</summary>
-            <div class="faq-answer"><div><p>Pilates e reabilitação pelo método pilates. A aula pode seguir para condicionamento, postura, força, dor ou retorno ao movimento, conforme a avaliação. Quem está grávida encontra o caminho na página de <a href="../pilates-para-gestantes/">pilates para gestantes</a>. Dor nas costas está na página de <a href="../pilates-para-dor-nas-costas/">pilates para dor nas costas</a>.</p></div></div>
-          </details>
-          <details class="faq-item">
-            <summary>Tem fisioterapia no Vila Nova?</summary>
-            <div class="faq-answer"><div><p>Não. Fisioterapia e terapias manuais são no estúdio do Anita Garibaldi, Rua Anita Garibaldi, 293. No Vila Nova o atendimento é pilates e reabilitação pelo método pilates.</p></div></div>
-          </details>
-          <details class="faq-item">
-            <summary>Qual o horário do estúdio do Vila Nova?</summary>
-            <div class="faq-answer"><div><p>De segunda a sexta, das 6h às 21h, na Rua São Firmino, 88.</p></div></div>
-          </details>
-          <details class="faq-item">
-            <summary>Como agendar pilates no Vila Nova?</summary>
-            <div class="faq-answer"><div><p>Pelo WhatsApp (47) 99289-7343. Diga que prefere a unidade do Vila Nova.</p></div></div>
-          </details>
+          <p><a class="btn" href="https://wa.me/5547992897343?text=Ol%C3%A1%2C%20quero%20conhecer%20a%20unidade%20do%20Vila%20Nova%20da%20L%C3%B3tus." target="_blank" rel="noopener">Conheça nossa unidade Vila Nova</a></p>
         </div>
       </div>
     </section>
@@ -233,33 +361,97 @@
     <section class="section contact" id="contato">
       <div class="wrap contact__inner">
         <div class="contact__panel reveal">
-          <p class="eyebrow">Como chegar</p>
-          <h2>Rua São Firmino, 88.</h2>
-          <p>Unidade do Vila Nova. Pilates e reabilitação pelo método pilates. Segunda a sexta, das 6h às 21h.</p>
+          <p class="eyebrow">Onde estamos</p>
+          <h2>Estamos no Vila Nova, em Joinville.</h2>
+          <p>Lótus FisioPilates, unidade Vila Nova. Pilates e reabilitação pelo método Pilates, com aula conduzida por fisioterapeutas. A unidade tem estacionamento.</p>
           <dl class="info">
             <dt>Endereço</dt>
-            <dd>Rua São Firmino, 88, Vila Nova, Joinville</dd>
+            <dd>Rua São Firmino, 88, Vila Nova, Joinville, Santa Catarina</dd>
             <dt>Horários</dt>
             <dd>Segunda a sexta, das 06:00 às 21:00</dd>
+            <dt>Estacionamento</dt>
+            <dd>Na unidade</dd>
             <dt>WhatsApp</dt>
             <dd><a href="https://wa.me/5547992897343" target="_blank" rel="noopener">+55 47 99289-7343</a></dd>
-            <dt>Instagram</dt>
-            <dd><a href="https://www.instagram.com/lotusfisiopilatesjlle/" target="_blank" rel="noopener">@lotusfisiopilatesjlle</a></dd>
           </dl>
           <div class="contact-actions">
-            <a class="btn" href="https://wa.me/5547992897343?text=Ol%C3%A1%2C%20quero%20agendar%20pilates%20no%20Vila%20Nova%20na%20L%C3%B3tus." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+            <a class="btn" href="https://wa.me/5547992897343?text=Ol%C3%A1%2C%20quero%20agendar%20uma%20aula%20avaliativa%20no%20Vila%20Nova%20na%20L%C3%B3tus." target="_blank" rel="noopener">Agende sua aula avaliativa</a>
+            <a class="btn btn--ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20S%C3%A3o%20Firmino%2088%20Joinville" target="_blank" rel="noopener">Como chegar</a>
           </div>
         </div>
         <div class="contact__maps reveal">
           <div class="contact__map">
-            <iframe src="https://www.google.com/maps?q=Rua%20S%C3%A3o%20Firmino%2C%2088%2C%20Joinville%20-%20SC&amp;output=embed" title="Mapa da Lótus FisioPilates na Rua São Firmino, 88, Joinville" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <iframe src="https://www.google.com/maps?q=Rua%20S%C3%A3o%20Firmino%2C%2088%2C%20Joinville%20-%20SC&amp;output=embed" title="Mapa da Lótus FisioPilates na Rua São Firmino, 88, Vila Nova, Joinville" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
             <div class="map-card">
               <span>Vila Nova</span>
               <strong>Rua São Firmino, 88</strong>
-              <p>Pilates e reabilitação pelo método pilates · 06:00 às 21:00</p>
-              <a href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20S%C3%A3o%20Firmino%2088%20Joinville" target="_blank" rel="noopener">Abrir no Google Maps</a>
+              <p>Pilates com fisioterapeutas · estacionamento · 06:00 às 21:00</p>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20S%C3%A3o%20Firmino%2088%20Joinville" target="_blank" rel="noopener">Abrir rota no Google Maps</a>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft" id="faq">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Dúvidas frequentes</p>
+          <h2>Perguntas de quem procura Pilates no Vila Nova.</h2>
+        </div>
+        <div class="faq-list reveal">
+          <details class="faq-item is-open" open>
+            <summary>Onde fazer Pilates no Vila Nova, em Joinville?</summary>
+            <div class="faq-answer"><div><p>Na Lótus FisioPilates, Rua São Firmino, 88, no bairro Vila Nova, em Joinville, Santa Catarina. A unidade tem estacionamento. O horário é de segunda a sexta, das 6h às 21h.</p></div></div>
+          </details>
+          <details class="faq-item">
+            <summary>Como escolher um bom estúdio de Pilates?</summary>
+            <div class="faq-answer"><div><p>Procure aula avaliativa, um plano feito para você, acompanhamento de quem entende do corpo e progressão ao longo do tempo. No Vila Nova, a Lótus FisioPilates conduz o Pilates com fisioterapeutas, na Rua São Firmino, 88.</p></div></div>
+          </details>
+          <details class="faq-item">
+            <summary>O Pilates é indicado para quem sente dor nas costas?</summary>
+            <div class="faq-answer"><div><p>Pode auxiliar, depois da avaliação. Força, mobilidade e controle postural podem deixar a lombar e a cervical mais estáveis. Não substitui o médico e não promete o fim da dor. Na Lótus, a reabilitação pelo método acontece no Vila Nova. O detalhe da dor nas costas está em <a href="../pilates-para-dor-nas-costas/">Pilates para dor nas costas</a>.</p></div></div>
+          </details>
+          <details class="faq-item">
+            <summary>Gestantes podem praticar Pilates?</summary>
+            <div class="faq-answer"><div><p>Podem, com liberação do pré-natal. No Vila Nova a aula é conduzida por fisioterapeutas e ajustada à barriga e ao trimestre. O caminho está na página de <a href="../pilates-para-gestantes/">Pilates para gestantes</a>.</p></div></div>
+          </details>
+          <details class="faq-item">
+            <summary>Idosos podem fazer Pilates?</summary>
+            <div class="faq-answer"><div><p>Podem. O Pilates para a terceira idade, no Vila Nova, trabalha equilíbrio, força e mobilidade no ritmo da pessoa, com fisioterapeuta por perto.</p></div></div>
+          </details>
+          <details class="faq-item">
+            <summary>Nunca pratiquei Pilates. Posso começar?</summary>
+            <div class="faq-answer"><div><p>Pode. A aula avaliativa parte do que você consegue fazer no dia, inclusive se você é sedentário ou nunca treinou. Não é preciso experiência anterior.</p></div></div>
+          </details>
+          <details class="faq-item">
+            <summary>O Pilates ajuda a melhorar a postura?</summary>
+            <div class="faq-answer"><div><p>Pode contribuir. A aula organiza coluna, peito e quadril e treina o controle do centro do corpo. Na Lótus do Vila Nova o plano segue a avaliação.</p></div></div>
+          </details>
+          <details class="faq-item">
+            <summary>O Pilates ajuda no fortalecimento muscular?</summary>
+            <div class="faq-answer"><div><p>Ajuda a ganhar força com controle, no Cadillac, na chair e nos outros aparelhos do estúdio. A carga sobe conforme você evolui. Quem busca condicionamento encontra o recorte em <a href="../pilates-para-condicionamento-fisico/">Pilates para condicionamento físico</a>.</p></div></div>
+          </details>
+          <details class="faq-item">
+            <summary>O Pilates pode auxiliar na recuperação de lesões?</summary>
+            <div class="faq-answer"><div><p>Pode auxiliar na recuperação funcional, quando houver indicação e depois da avaliação. No Vila Nova isso é reabilitação pelo método Pilates. Não é atendimento de fisioterapia.</p></div></div>
+          </details>
+          <details class="faq-item">
+            <summary>Qual a diferença entre Pilates e fisioterapia?</summary>
+            <div class="faq-answer"><div><p>O Pilates é o método de movimento. Na unidade do Vila Nova ele é conduzido por fisioterapeutas. A fisioterapia, como tratamento, e as terapias manuais são na sede do Anita Garibaldi, Rua Anita Garibaldi, 293.</p></div></div>
+          </details>
+          <details class="faq-item">
+            <summary>Como são planejadas as aulas na Lótus FisioPilates?</summary>
+            <div class="faq-answer"><div><p>A aula avaliativa escuta objetivo, limite e condição do dia. A fisioterapeuta planeja o exercício e acompanha a evolução. O ritmo é o seu, e a progressão continua.</p></div></div>
+          </details>
+          <details class="faq-item">
+            <summary>As aulas respeitam as limitações de cada aluno?</summary>
+            <div class="faq-answer"><div><p>Sim. A aula muda se a dor, a barriga ou o cansaço pedem outro caminho. Respeitar o limite não significa repetir sempre o mesmo exercício.</p></div></div>
+          </details>
+          <details class="faq-item">
+            <summary>Como agendar uma aula avaliativa na unidade Vila Nova?</summary>
+            <div class="faq-answer"><div><p>Pelo WhatsApp <a href="https://wa.me/5547992897343?text=Ol%C3%A1%2C%20quero%20agendar%20uma%20aula%20avaliativa%20no%20Vila%20Nova%20na%20L%C3%B3tus." target="_blank" rel="noopener">(47) 99289-7343</a>. Diga que quer a aula avaliativa na unidade do Vila Nova, Rua São Firmino, 88.</p></div></div>
+          </details>
         </div>
       </div>
     </section>
@@ -276,7 +468,7 @@
       <a href="https://www.instagram.com/lotusfisiopilatesjlle/" target="_blank" rel="noopener">Instagram</a>
     </div>
   </footer>
-  <a class="wpp" href="https://wa.me/5547992897343?text=Ol%C3%A1%2C%20quero%20agendar%20pilates%20no%20Vila%20Nova%20na%20L%C3%B3tus." target="_blank" rel="noopener" aria-label="Conversar pelo WhatsApp"><svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C22 6.45 17.5 2 12.04 2zm5.8 14.16c-.24.68-1.42 1.31-1.95 1.38-.5.07-1.13.1-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.8-4.17-4.94-4.37-.14-.2-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1.01-2.41.27-.29.58-.36.78-.36.2 0 .39 0 .56.01.18.01.42-.07.66.5.24.59.82 2.01.89 2.16.07.15.12.32.02.51-.09.2-.14.32-.27.49-.14.17-.29.38-.41.51-.14.14-.28.29-.12.57.16.27.72 1.19 1.55 1.93 1.07.95 1.97 1.24 2.24 1.38.27.14.43.12.59-.07.16-.2.68-.79.86-1.06.18-.27.36-.22.61-.13.25.09 1.59.75 1.86.89.27.14.45.2.52.31.07.12.07.66-.17 1.34z"/></svg><span>WhatsApp</span></a>
+  <a class="wpp" href="https://wa.me/5547992897343?text=Ol%C3%A1%2C%20quero%20agendar%20uma%20aula%20avaliativa%20no%20Vila%20Nova%20na%20L%C3%B3tus." target="_blank" rel="noopener" aria-label="Conversar pelo WhatsApp"><svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C22 6.45 17.5 2 12.04 2zm5.8 14.16c-.24.68-1.42 1.31-1.95 1.38-.5.07-1.13.1-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.8-4.17-4.94-4.37-.14-.2-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1.01-2.41.27-.29.58-.36.78-.36.2 0 .39 0 .56.01.18.01.42-.07.66.5.24.59.82 2.01.89 2.16.07.15.12.32.02.51-.09.2-.14.32-.27.49-.14.17-.29.38-.41.51-.14.14-.28.29-.12.57.16.27.72 1.19 1.55 1.93 1.07.95 1.97 1.24 2.24 1.38.27.14.43.12.59-.07.16-.2.68-.79.86-1.06.18-.27.36-.22.61-.13.25.09 1.59.75 1.86.89.27.14.45.2.52.31.07.12.07.66-.17 1.34z"/></svg><span>WhatsApp</span></a>
   <script src="../assets/js/script.js"></script>
 </body>
 </html>
