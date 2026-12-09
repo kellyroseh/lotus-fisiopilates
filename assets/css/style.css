@@ -1971,6 +1971,20 @@ body { font-family: "Manrope Local", Arial, sans-serif; }
   text-underline-offset: 3px;
 }
 
+.intro-copy a.btn,
+.faq-answer a.btn,
+.editorial__copy a.btn {
+  color: #fff;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.intro-copy a.btn:hover,
+.faq-answer a.btn:hover,
+.editorial__copy a.btn:hover {
+  color: #fff;
+}
+
 .city-more {
   max-width: 720px;
   margin: 1.4rem 0 0;
